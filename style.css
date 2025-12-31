@@ -1,0 +1,17 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: yellow;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    color: darkblue;
+    align-items: center;
+
+}
+
+img {
+    align-items: center;
+}
